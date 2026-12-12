@@ -1,0 +1,25 @@
+# données (régénérables avec les scripts, sous licence CC BY-NC-SA)
+data/
+
+# Python / environnement
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# macOS / éditeur
+.DS_Store
+.idea/
+.vscode/
+
+# fichiers de sortie temporaires
+out*.txt
+minecraft/
+
+scratch/
+eval/results_qwen3_8b*.csv
+
+# build
+dist/
+*.egg-info/

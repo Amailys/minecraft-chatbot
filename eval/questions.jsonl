@@ -1,0 +1,40 @@
+{"id": "q01", "type": "stat", "question": "How much health does an Enderman have?", "expected_pages": ["Enderman"], "expected_sections": ["Lead"], "must_contain": ["40 HP"]}
+{"id": "q02", "type": "stat", "question": "How many hearts of health does an iron golem have?", "expected_pages": ["Iron Golem"], "expected_sections": ["Lead"], "must_contain": ["100 HP"]}
+{"id": "q03", "type": "stat", "question": "What is the durability of an iron pickaxe?", "expected_pages": ["Iron Pickaxe"], "expected_sections": ["Lead"], "must_contain": ["250", "251"]}
+{"id": "q04", "type": "stat", "question": "How much damage does a netherite sword deal?", "expected_pages": ["Netherite Sword"], "expected_sections": ["Lead"], "must_contain": ["8 HP", "9 HP"]}
+{"id": "q05", "type": "craft", "question": "How do I craft a bow?", "expected_pages": ["Bow"], "expected_sections": ["Obtaining"], "must_contain": []}
+{"id": "q06", "type": "craft", "question": "What do I need to craft a furnace?", "expected_pages": ["Furnace"], "expected_sections": ["Obtaining"], "must_contain": []}
+{"id": "q07", "type": "drop", "question": "What does a ghast drop when it dies?", "expected_pages": ["Ghast"], "expected_sections": ["Drops"], "must_contain": ["Ghast tear", "Gunpowder"]}
+{"id": "q08", "type": "drop", "question": "What items can I get from killing a cow?", "expected_pages": ["Cow"], "expected_sections": ["Drops"], "must_contain": ["Leather", "Raw Beef"]}
+{"id": "q09", "type": "drop", "question": "How much XP do I get for killing the Ender Dragon?", "expected_pages": ["Ender Dragon"], "expected_sections": ["Death and drops"], "must_contain": ["12000", "12,000"]}
+{"id": "q10", "type": "behavior", "question": "What makes an Enderman angry?", "expected_pages": ["Enderman"], "expected_sections": ["Behavior"], "must_contain": ["eyes", "endermite"]}
+{"id": "q11", "type": "behavior", "question": "How can I cure a zombie villager?", "expected_pages": ["Villager"], "expected_sections": ["Spawning"], "must_contain": ["golden apple", "Weakness"]}
+{"id": "q12", "type": "behavior", "question": "How can I get an iron golem to spawn?", "expected_pages": ["Iron Golem"], "expected_sections": ["Spawning"], "must_contain": ["iron block", "carved pumpkin"]}
+{"id": "q13", "type": "stat", "question": "How good is a wooden sword at breaking cobwebs?", "expected_pages": ["Wooden Sword"], "expected_sections": ["Lead"], "must_contain": ["15 (on cobwebs)"]}
+{"id": "q14", "type": "table", "question": "What is the maximum level of Depth Strider?", "expected_pages": ["Chainmail Boots", "Diamond Boots", "Golden Boots", "Iron Boots", "Leather Boots", "Netherite Boots"], "expected_sections": ["Usage"], "must_contain": ["Depth Strider III", "Depth Strider"]}
+{"id": "q15", "type": "edition", "question": "Does a diamond sword deal the same damage in Java and Bedrock?", "expected_pages": ["Diamond Sword"], "expected_sections": ["Lead"], "must_contain": ["7 HP", "8 HP"]}
+{"id": "q16", "type": "table", "question": "Does a skeleton prevent me from sleeping in a bed in Bedrock Edition?", "expected_pages": ["Bed"], "expected_sections": ["Usage"], "must_contain": ["Skeleton"]}
+{"id": "q17", "type": "multi-page", "question": "Which has more durability, a golden pickaxe or an iron pickaxe?", "expected_pages": ["Golden Pickaxe", "Iron Pickaxe"], "expected_sections": ["Lead"], "must_contain": ["250", "251", "32", "33"]}
+{"id": "q18", "type": "unanswerable", "question": "How do I breed pandas?", "expected_pages": [], "must_contain": []}
+{"id": "q19", "type": "unanswerable", "question": "How do I find a woodland mansion?", "expected_pages": [], "must_contain": []}
+{"id": "q20", "type": "unanswerable", "question": "How do I tame a wolf?", "expected_pages": [], "must_contain": []}
+{"id": "q21", "type": "craft", "question": "How do I craft a crossbow?", "expected_pages": ["Crossbow"], "expected_sections": ["Obtaining"], "must_contain": ["Tripwire Hook"]}
+{"id": "q22", "type": "craft", "question": "How do I craft a crafting table?", "expected_pages": ["Crafting Table"], "expected_sections": ["Obtaining"], "must_contain": ["planks"]}
+{"id": "q23", "type": "craft", "question": "What do I need to craft a blast furnace?", "expected_pages": ["Blast Furnace"], "expected_sections": ["Obtaining"], "must_contain": ["Smooth Stone"]}
+{"id": "q24", "type": "craft", "question": "How do I craft a flint and steel?", "expected_pages": ["Flint and Steel"], "expected_sections": ["Obtaining"], "must_contain": ["Flint"]}
+{"id": "q25", "type": "craft", "question": "How do I craft an iron sword?", "expected_pages": ["Iron Sword"], "expected_sections": ["Obtaining"], "must_contain": ["Iron Ingot"]}
+{"id": "q26", "type": "stat", "question": "How much health does a Wither have?", "expected_pages": ["Wither"], "expected_sections": ["Lead"], "must_contain": ["300 HP", "450 HP", "600 HP"]}
+{"id": "q27", "type": "stat", "question": "What is the durability of a diamond pickaxe?", "expected_pages": ["Diamond Pickaxe"], "expected_sections": ["Lead"], "must_contain": ["1561", "1562"]}
+{"id": "q28", "type": "stat", "question": "What is the attack speed of a stone sword?", "expected_pages": ["Stone Sword"], "expected_sections": ["Lead"], "must_contain": ["1.6"]}
+{"id": "q29", "type": "stat", "question": "How many armor points does an iron chestplate give?", "expected_pages": ["Iron Chestplate"], "expected_sections": ["Lead"], "must_contain": []}
+{"id": "q30", "type": "drop", "question": "What does a creeper drop when it dies?", "expected_pages": ["Creeper"], "expected_sections": ["Drops"], "must_contain": ["Gunpowder"]}
+{"id": "q31", "type": "craft", "question": "How do I craft a shield?", "expected_pages": ["Shield"], "expected_sections": ["Obtaining"], "must_contain": ["Iron Ingot"]}
+{"id": "q32", "type": "behavior", "question": "How long must a player stand in a Nether portal to be teleported?", "expected_pages": ["Nether Portal"], "expected_sections": ["Behavior"], "must_contain": ["4 seconds"]}
+{"id": "q33", "type": "behavior", "question": "What makes a creeper explode?", "expected_pages": ["Creeper"], "expected_sections": ["Behavior"], "must_contain": ["3 blocks", "sight"]}
+{"id": "q34", "type": "stat", "question": "What is the blast resistance of obsidian?", "expected_pages": ["Obsidian"], "expected_sections": ["Lead", "Usage"], "must_contain": ["1200", "1,200"]}
+{"id": "q35", "type": "edition", "question": "Does a wooden sword deal the same damage in Java and Bedrock?", "expected_pages": ["Wooden Sword"], "expected_sections": ["Lead"], "must_contain": ["4 HP", "5 HP"]}
+{"id": "q36", "type": "multi-page", "question": "Which deals more damage, an iron sword or a stone sword?", "expected_pages": ["Iron Sword", "Stone Sword"], "expected_sections": ["Lead"], "must_contain": ["5 HP", "6 HP", "7 HP"]}
+{"id": "q37", "type": "table", "question": "What is the maximum level of Thorns?", "expected_pages": ["Leather Boots", "Chainmail Boots", "Iron Boots", "Golden Boots", "Diamond Boots", "Netherite Boots"], "expected_sections": ["Usage"], "must_contain": ["Thorns"]}
+{"id": "q38", "type": "unanswerable", "question": "How do I breed horses?", "expected_pages": [], "must_contain": []}
+{"id": "q39", "type": "unanswerable", "question": "What does a squid drop when it dies?", "expected_pages": [], "must_contain": []}
+{"id": "q40", "type": "unanswerable", "question": "How do I make a cake?", "expected_pages": [], "must_contain": []}

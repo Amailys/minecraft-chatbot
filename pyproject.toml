@@ -1,0 +1,41 @@
+[project]
+name = "minecraft-chatbot"
+version = "0.1.0"
+description = "Local RAG chatbot over a subset of the Minecraft Wiki (Ollama, ChromaDB, Streamlit)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "requests==2.34.2",
+]
+
+# One group per building block, so each Docker image installs only what it runs.
+# `uv sync` installs all of them (see default-groups below).
+[dependency-groups]
+api = [                      # backend: retrieval + generation + HTTP API
+    "chromadb==1.5.9",
+    "langchain-core==1.8.4",
+    "langchain-ollama==1.1.0",
+    "langchain-chroma==1.1.0",
+    "fastapi==0.166.0",
+    "uvicorn==0.56.0",
+]
+ui = [                       # frontend
+    "streamlit==1.67.0",
+]
+corpus = [                   # building the corpus from the wiki
+    "mwparserfromhell==0.7.2",
+]
+
+[tool.uv]
+default-groups = ["api", "ui", "corpus"]
+
+[project.scripts]
+minecraft-chatbot = "minecraft_chatbot.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/minecraft_chatbot"]
